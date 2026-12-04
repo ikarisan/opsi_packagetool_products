@@ -1,9 +1,9 @@
 # opsi-Produkte
 
-Produktdefinitionen für das **opsi-Paketbau-Framework**
-([opsi_packagetool](https://github.com/ikarisan/opsi_packagetool)). Je Programm ein Verzeichnis mit
-einer `product.toml`, die beschreibt, wie das Framework daraus ein opsi-Paket für Windows-Clients
-baut: Installertyp, Erkennung, Installeraufruf, Versionsprüfung und woher der Installer kommt.
+Produktdefinitionen für das **opsi-Paketbau-Framework** (`opsi_packagetool`, bisher nicht
+öffentlich). Je Programm ein Verzeichnis mit einer `product.toml`, die beschreibt, wie das Framework
+daraus ein opsi-Paket für Windows-Clients baut: Installertyp, Erkennung, Installeraufruf,
+Versionsprüfung und woher der Installer kommt.
 
 Dieses Repository enthält **keine Installer und keine sonstigen Binärdateien wie z. B. Icons**,
 sondern nur die kleinen Textdateien. Die Installer holt das Panel des Frameworks bei Bedarf selbst
@@ -118,8 +118,8 @@ Wortlaut steht in [`LICENSE`](LICENSE) („The Unlicense“).
 
 ## English
 
-Product definitions for the **opsi packaging framework**
-([opsi_packagetool](https://github.com/ikarisan/opsi_packagetool)): one folder per program, with a
+Product definitions for the **opsi packaging framework** (`opsi_packagetool`, not public yet):
+one folder per program, with a
 `product.toml` that tells the framework how to build an opsi package for Windows clients. No
 installers and no other binary files (such as icons) are included, only the small text files; the
 framework's panel fetches installers from the vendor on demand. A product that names an icon needs
