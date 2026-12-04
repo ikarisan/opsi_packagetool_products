@@ -1,0 +1,9 @@
+# Alles ausser den kleinen Textdateien bleibt draussen.
+/*/*
+!/*/product.toml
+!/*/probe.json
+!/*/check.json
+!/*/version.json
+!/*/payload/
+/*/payload/*
+!/*/payload/policies.json
